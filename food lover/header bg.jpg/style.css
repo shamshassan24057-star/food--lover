@@ -1,0 +1,1190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(home_bg.jpg);
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+}
+
+.nav .logo img {
+    width: 80px;
+    height: 80px;
+    margin-top: 30px;
+    margin-left: 50px;
+
+
+}
+
+.nav .main-nav ul {
+    display: inline-flex;
+    width: 600px;
+}
+
+.nav .main-nav ul li {
+    list-style-type: none;
+}
+
+.nav .main-nav ul li a {
+    padding: 10px 20px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: system-ui;
+}
+
+.letter {
+    text-align: center;
+    font-family: system-ui;
+    padding: 80px 0;
+}
+
+.letter h1 {
+    padding: 20px 0;
+    color: white;
+    font-size: 50px;
+}
+
+.letter span {
+    color: orange;
+}
+
+.letter p {
+    color: white;
+    padding-bottom: 50px;
+}
+
+.letter a {
+    text-decoration: none;
+    border: 1px solid white;
+    font-size: 15px;
+    border-radius: 20px;
+    color: white;
+    padding: 15px 30px;
+}
+
+.title {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.title h2 {
+    font-family: system-ui;
+    font-size: 35px;
+    padding-bottom: 20px;
+}
+
+.title p {
+    font-family: system-ui;
+    font-size: 13px;
+    padding-bottom: 50px;
+    color: gray;
+}
+
+.body {
+    display: flex;
+    padding-bottom: 80px;
+}
+
+.title1 {
+    padding: 0 50px;
+}
+
+.title1 p {
+    padding-bottom: 80px;
+    padding-right: 100px;
+
+    line-height: 30px;
+    color: gray;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.title1 a {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.title2 img {
+    width: 300px;
+    height: 300px;
+    padding-bottom: 50px;
+}
+
+.ofer {
+    background-color: rgb(2, 2, 39);
+    height: 80vh;
+}
+
+.offer {
+    text-align: center;
+    padding: 50px 0;
+    color: aliceblue;
+    font-family: system-ui;
+
+}
+
+.offer h3 {
+    color: orange;
+    padding-bottom: 20px;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+
+.offer p {
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+.offers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.offers img {
+    width: 100px;
+    height: 100px;
+}
+
+.offers .offer1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.offer1 h4 {
+
+    color: white;
+    font-size: 30px;
+    font-family: system-ui;
+}
+
+.offer1 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer1 p del {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer1 p span {
+    color: orange;
+    padding-left: 10px;
+}
+
+.offers .offer2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.offer2 h4 {
+
+    color: white;
+    font-size: 30px;
+    font-family: system-ui;
+}
+
+.offer2 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer2 p del {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer2 p span {
+    color: orange;
+    padding-left: 10px;
+}
+
+.offers .offer3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.offer3 h4 {
+
+    color: white;
+    font-size: 30px;
+    font-family: system-ui;
+}
+
+.offer3 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer3 p del {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.offer3 p span {
+    color: orange;
+    padding-left: 10px;
+}
+
+.menu {
+    background-color: wheat;
+}
+
+.text {
+    text-align: center;
+    font-family: system-ui;
+    padding: 30px 0;
+}
+
+.text h5 {
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+
+.text p {
+    color: hsl(0, 0%, 50%);
+    font-size: 15px;
+}
+
+.menus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+
+}
+
+.menu1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 50PX;
+}
+
+.menus .menu1 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra1 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 80px;
+}
+
+.pra1 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra2 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra2 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra3 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra3 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.pra4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra4 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 80px;
+}
+
+.pra4 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra5 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra5 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.menu2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 40px;
+    margin-bottom: 50PX;
+
+}
+
+.menu2 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra6 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra6 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra7 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra7 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra7 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra8 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra8 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra8 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra9 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra9 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 150px;
+}
+
+.pra9 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra10 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra10 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 80px;
+}
+
+.pra10 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+
+}
+
+.foo1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pra11 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pragraph {
+    padding-left: 100px;
+    font-family: system-ui;
+    font-size: 15px;
+
+}
+
+.pragraph p {
+    padding-top: 10px;
+}
+
+.pra11 h4 {
+    font-family: system-ui;
+    font-size: 20px;
+    padding-right: 80px;
+}
+
+.pra11 p span {
+    color: orange;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+.pragraph hr {
+    border: 1px dashed orange;
+}
+
+button a {
+    text-decoration: none;
+    font-family: system-ui;
+    font-size: 15px;
+    padding: 10px 15px;
+    color: white;
+}
+
+button {
+    border-radius: 10px;
+    background-color: orange;
+    border: 1px solid orange;
+    height: 50px;
+    margin-left: 500px;
+    margin-bottom: 100px;
+}
+
+.day-time {
+    background-color: rgb(219, 160, 82);
+}
+
+.day {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 0;
+
+}
+
+.day img {
+    width: 100px;
+    height: 90px;
+    border-radius: 20px;
+}
+
+.day1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.day1 h5 {
+    color: white;
+    font-size: 25px;
+    font-family: system-ui;
+}
+
+.day1 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.day2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.day2 h5 {
+    color: white;
+    font-size: 25px;
+    font-family: system-ui;
+}
+
+.day2 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.day3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.day3 h5 {
+    color: white;
+    font-size: 25px;
+    font-family: system-ui;
+}
+
+.day3 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.day4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.day4 h5 {
+    color: white;
+    font-size: 25px;
+    font-family: system-ui;
+}
+
+.day4 p {
+    color: white;
+    font-family: system-ui;
+    font-size: 15px;
+}
+
+.gallery {
+    background-color: rgb(2, 2, 32);
+    min-height: 80vh;
+    margin-bottom: 50px;
+
+}
+
+h3 {
+    text-align: center;
+    font-size: 35px;
+    font-family: system-ui;
+    padding: 30px 0;
+    color: white;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.content img {
+    width: 300px;
+    height: 290px;
+    border-radius: 20px;
+    opacity: 0.6;
+}
+
+.content img:hover {
+    opacity: 1;
+}
+
+.format {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.form-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    font-family: system-ui;
+}
+
+.form-title .icon1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.icon2 {
+    display: flex;
+    color: orange;
+}
+
+.icon2 p {
+    padding-left: 20px;
+    color: black;
+}
+
+.icon3 {
+    display: flex;
+    color: orange;
+}
+
+.icon3 p {
+    padding-left: 20px;
+    color: black;
+}
+
+.icon4 {
+    display: flex;
+}
+
+.icon4 a {
+    color: black;
+    text-decoration: none;
+    color: orange;
+}
+
+.icon4 p {
+    padding-left: 20px;
+}
+
+.form-title .icon {
+    text-decoration: none;
+    display: flex;
+    gap: 30px;
+}
+
+.form-title .icon a {
+    color: black;
+    font-size: 30px;
+
+
+}
+
+.form-title h6 {
+    font-size: 30px;
+}
+
+.form-title p {
+    font-size: 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form input {
+    height: 35px;
+    padding-left: 20px;
+    background-color: #c2baba;
+    border: 1px solid #c2baba;
+    font-family: system-ui;
+    font-size: 13px;
+
+}
+
+.form textarea {
+    height: 100px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    background-color: #c2baba;
+    border: 1px solid #c2baba;
+    font-family: system-ui;
+    font-size: 13px;
+
+}
+
+.form a {
+    text-decoration: none;
+    border: 1px solid orange;
+    border-radius: 10px;
+    background-color: orange;
+    font-size: 15px;
+    font-family: system-ui;
+    padding: 10px 0;
+    text-align: center;
+    width: 150px;
+    color: white;
+}
+
+.footer {
+    height: 80px;
+    background-color: #010c2c;
+
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.footer .last {
+    color: white;
+    font-family: system-ui;
+
+}
+
+@media(max-width: 768px) {
+    .nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .main-nav {
+        width: 400px;
+    }
+
+    .letter h1 {
+        font-size: 25px;
+        font-weight: 25px;
+    }
+
+    .letter p {
+        font-size: 20px;
+        font-weight: 20px;
+    }
+
+    .title h2 {
+        font-size: 40px;
+    }
+
+    .title2 {
+        display: none;
+    }
+
+    .title1 p {
+        display: flex;
+    }
+
+    .ofer {
+        height: auto;
+        padding: 30px 10px;
+    }
+
+    .ofer .offers {
+        flex-direction: column;
+    }
+
+    .menus {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu button {
+
+        margin-left: 220px;
+        width: 200px;
+
+    }
+
+    .day-time {
+        height: auto;
+        padding: 30px 10px;
+    }
+
+    .day-time .day {
+        flex-direction: column;
+    }
+
+    .gallery {
+        height: auto;
+        padding: 30px 10px;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .formats {
+        padding: 30px 10px;
+    }
+
+    .format {
+        flex-direction: column;
+    }
+}
